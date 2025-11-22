@@ -1,0 +1,26 @@
+[project]
+name = "wedge"
+version = "0.1.0"
+description = "CLI tool for converting Parquet files to CSV using DuckDB"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "duckdb",
+    "typer",
+    "pytest",
+    "pandas",
+    "pyarrow",
+    "rich>=14.2.0",
+]
+
+[project.scripts]
+wedge = "wedge.main:app"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["wedge"]
+
+
