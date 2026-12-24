@@ -1,37 +1,4 @@
-<pre>
-▗▖ ▗▖▗▄▄▄▖▗▄▄▄   ▗▄▄▖▗▄▄▄▖
-▐▌ ▐▌▐▌   ▐▌  █ ▐▌   ▐▌   
-▐▌ ▐▌▐▛▀▀▘▐▌  █ ▐▌▝▜▌▐▛▀▀▘
-▐▙█▟▌▐▙▄▄▖▐▙▄▄▀ ▝▚▄▞▘▐▙▄▄▖
-</pre>
-
-A command-line interface (CLI) tool for efficiently converting Parquet files to CSV format using DuckDB.
-
-## Installation
-
-First, install `uv` if you haven't already:
-
-```bash
-curl -LsSf https://astral.sh/uv/install.sh | sh
-# or
-pip install uv
-```
-
-Then, set up the project:
-
-```bash
-uv venv
-source .venv/bin/activate
-uv pip install -e .
-```
-
-## Usage
-
-Run the tool using the `wedge` command:
-
-```bash
-wedge --help
-```
+A CLI tool for converting Parquet files to CSV format with DuckDB.
 
 ## Examples
 
